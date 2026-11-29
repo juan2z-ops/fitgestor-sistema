@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FitGestor | Gestão de academias</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">FG</div><div><strong>FitGestor</strong><small>Gestão inteligente</small></div></div>
+    <nav>
+      <button class="nav-item active" data-view="dashboard">▦ <span>Visão geral</span></button>
+      <button class="nav-item" data-view="students">♙ <span>Alunos</span></button>
+      <button class="nav-item" data-view="plans">▤ <span>Planos</span></button>
+      <button class="nav-item" data-view="payments">R$ <span>Mensalidades</span></button>
+      <button class="nav-item" data-view="checkin">✓ <span>Check-in</span></button>
+      <button class="nav-item" data-view="workouts">▣ <span>Fichas de treino</span></button>
+      <button class="nav-item" data-view="reports">▥ <span>Relatórios</span></button>
+    </nav>
+    <div class="sidebar-foot"><span class="status-dot"></span> Ambiente demonstrativo</div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><p class="eyebrow">PAINEL ADMINISTRATIVO</p><h1 id="page-title">Visão geral</h1></div><div class="user-chip"><div class="avatar">AD</div><div><strong>Administrador</strong><small>Equipe Pulsar</small></div></div></header>
+    <section id="app"></section>
+    <footer>FitGestor · Projeto acadêmico Equipe Pulsar · Dados salvos neste navegador</footer>
+  </main>
+  <dialog id="modal"><form method="dialog" id="modal-form"><div class="modal-head"><h2 id="modal-title">Novo registro</h2><button class="icon-btn" type="button" id="modal-close" aria-label="Fechar">×</button></div><div id="modal-fields"></div><div class="modal-actions"><button class="btn secondary" type="button" id="modal-cancel">Cancelar</button><button class="btn primary" id="modal-save" value="default">Salvar</button></div></form></dialog>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
